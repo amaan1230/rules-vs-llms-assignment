@@ -1,0 +1,668 @@
+{
+  "dataset_meta": {
+    "source": "NYC Open Data - 311 Service Requests from 2010 to Present (erm2-nwe9)",
+    "endpoint": "https://data.cityofnewyork.us/resource/erm2-nwe9.json",
+    "total_2023_rows_on_nyc_open_data": 3224723,
+    "sampled_rows": 24000,
+    "sample_days": [
+      "2023-01-01",
+      "2023-01-15",
+      "2023-02-01",
+      "2023-02-15",
+      "2023-03-01",
+      "2023-03-15",
+      "2023-04-01",
+      "2023-04-15",
+      "2023-05-01",
+      "2023-05-15",
+      "2023-06-01",
+      "2023-06-15",
+      "2023-07-01",
+      "2023-07-15",
+      "2023-08-01",
+      "2023-08-15",
+      "2023-09-01",
+      "2023-09-15",
+      "2023-10-01",
+      "2023-10-15",
+      "2023-11-01",
+      "2023-11-15",
+      "2023-12-01",
+      "2023-12-15"
+    ],
+    "rows_per_day_limit": 1000,
+    "columns": [
+      "unique_key",
+      "created_date",
+      "closed_date",
+      "agency",
+      "agency_name",
+      "complaint_type",
+      "descriptor",
+      "location_type",
+      "incident_zip",
+      "incident_address",
+      "city",
+      "borough",
+      "status",
+      "resolution_description",
+      "resolution_action_updated_date",
+      "latitude",
+      "longitude"
+    ]
+  },
+  "sampled_rows": 24000,
+  "unique_agencies": 14,
+  "unique_complaint_types": 135,
+  "unique_descriptors": 517,
+  "unique_resolution_texts": 323,
+  "null_rate_by_column": {
+    "unique_key": 0.0,
+    "created_date": 0.0,
+    "closed_date": 0.0116,
+    "agency": 0.0,
+    "agency_name": 0.0,
+    "complaint_type": 0.0,
+    "descriptor": 0.0102,
+    "location_type": 0.0953,
+    "incident_zip": 0.0115,
+    "incident_address": 0.0356,
+    "city": 0.0566,
+    "borough": 0.0,
+    "status": 0.0,
+    "resolution_description": 0.0052,
+    "resolution_action_updated_date": 0.003,
+    "latitude": 0.0129,
+    "longitude": 0.0129
+  },
+  "status_counts": {
+    "Closed": 23817,
+    "In Progress": 144,
+    "Open": 14,
+    "Pending": 12,
+    "Assigned": 8,
+    "Unspecified": 3,
+    "Started": 2
+  },
+  "real_issues": {
+    "closed_before_created": {
+      "count": 9,
+      "pct": 0.037,
+      "note": "",
+      "examples": [
+        {
+          "unique_key": "56679057",
+          "agency": "DOT",
+          "created_date": "2023-02-01T12:43:00.000",
+          "closed_date": "2023-01-31T12:42:00.000",
+          "status": "Pending"
+        },
+        {
+          "unique_key": "56679140",
+          "agency": "DOT",
+          "created_date": "2023-02-01T08:07:00.000",
+          "closed_date": "2023-01-31T08:06:00.000",
+          "status": "Pending"
+        },
+        {
+          "unique_key": "56679524",
+          "agency": "DOT",
+          "created_date": "2023-02-01T12:39:00.000",
+          "closed_date": "2023-01-27T12:39:00.000",
+          "status": "Pending"
+        }
+      ]
+    },
+    "zero_duration_closed_same_second": {
+      "count": 308,
+      "pct": 1.283,
+      "note": "closed in the same second it was created: auto-closed records that would distort time-to-resolve dashboards",
+      "examples": [
+        {
+          "unique_key": "56412696",
+          "agency": "DOHMH",
+          "complaint_type": "Rodent",
+          "created_date": "2023-01-01T22:26:23.000",
+          "closed_date": "2023-01-01T22:26:23.000"
+        },
+        {
+          "unique_key": "56412810",
+          "agency": "DOHMH",
+          "complaint_type": "Rodent",
+          "created_date": "2023-01-01T13:58:07.000",
+          "closed_date": "2023-01-01T13:58:07.000"
+        },
+        {
+          "unique_key": "56413014",
+          "agency": "DOHMH",
+          "complaint_type": "Rodent",
+          "created_date": "2023-01-01T13:52:36.000",
+          "closed_date": "2023-01-01T13:52:36.000"
+        }
+      ]
+    },
+    "duration_over_365_days": {
+      "count": 273,
+      "pct": 1.137,
+      "note": "",
+      "examples": [
+        {
+          "unique_key": "56412534",
+          "agency": "DSNY",
+          "created_date": "2023-01-01T18:15:08.000",
+          "closed_date": "2024-01-11T14:03:33.000"
+        },
+        {
+          "unique_key": "56412756",
+          "agency": "DOHMH",
+          "created_date": "2023-01-01T02:50:56.000",
+          "closed_date": "2024-06-03T22:59:11.000"
+        },
+        {
+          "unique_key": "56412767",
+          "agency": "DPR",
+          "created_date": "2023-01-01T12:47:22.000",
+          "closed_date": "2024-11-12T17:04:21.000"
+        }
+      ]
+    },
+    "closed_status_without_closed_date": {
+      "count": 117,
+      "pct": 0.487,
+      "note": "",
+      "examples": [
+        {
+          "unique_key": "57896350",
+          "agency": "DHS",
+          "status": "Closed",
+          "closed_date": ""
+        },
+        {
+          "unique_key": "58052322",
+          "agency": "DHS",
+          "status": "Closed",
+          "closed_date": ""
+        },
+        {
+          "unique_key": "58053565",
+          "agency": "DHS",
+          "status": "Closed",
+          "closed_date": ""
+        }
+      ]
+    },
+    "open_status_with_closed_date": {
+      "count": 19,
+      "pct": 0.079,
+      "note": "",
+      "examples": [
+        {
+          "unique_key": "56679057",
+          "agency": "DOT",
+          "status": "Pending",
+          "closed_date": "2023-01-31T12:42:00.000"
+        },
+        {
+          "unique_key": "56679140",
+          "agency": "DOT",
+          "status": "Pending",
+          "closed_date": "2023-01-31T08:06:00.000"
+        },
+        {
+          "unique_key": "56679524",
+          "agency": "DOT",
+          "status": "Pending",
+          "closed_date": "2023-01-27T12:39:00.000"
+        }
+      ]
+    },
+    "status_unspecified": {
+      "count": 3,
+      "pct": 0.013,
+      "note": "",
+      "examples": [
+        {
+          "unique_key": "57902853",
+          "agency": "DSNY",
+          "status": "Unspecified",
+          "resolution_description": "The Department of Sanitation investigated this complaint and found no condition at the location."
+        },
+        {
+          "unique_key": "58204729",
+          "agency": "DSNY",
+          "status": "Unspecified",
+          "resolution_description": "The Department of Sanitation collected the requested items."
+        },
+        {
+          "unique_key": "58820399",
+          "agency": "DSNY",
+          "status": "Unspecified",
+          "resolution_description": "The Department of Sanitation cleaned the location."
+        }
+      ]
+    },
+    "borough_unspecified": {
+      "count": 64,
+      "pct": 0.267,
+      "note": "",
+      "examples": [
+        {
+          "unique_key": "56531825",
+          "agency": "TLC",
+          "borough": "Unspecified",
+          "incident_zip": "",
+          "complaint_type": "Taxi Complaint"
+        },
+        {
+          "unique_key": "56679035",
+          "agency": "DOT",
+          "borough": "Unspecified",
+          "incident_zip": "",
+          "complaint_type": "Ferry Inquiry"
+        },
+        {
+          "unique_key": "56679571",
+          "agency": "TLC",
+          "borough": "Unspecified",
+          "incident_zip": "",
+          "complaint_type": "For Hire Vehicle Complaint"
+        }
+      ]
+    },
+    "zip_missing": {
+      "count": 275,
+      "pct": 1.146,
+      "note": "",
+      "examples": [
+        {
+          "unique_key": "56408061",
+          "agency": "DOT",
+          "complaint_type": "Traffic Signal Condition",
+          "borough": "BROOKLYN"
+        },
+        {
+          "unique_key": "56412433",
+          "agency": "DOT",
+          "complaint_type": "Traffic Signal Condition",
+          "borough": "BROOKLYN"
+        },
+        {
+          "unique_key": "56412512",
+          "agency": "NYPD",
+          "complaint_type": "Traffic",
+          "borough": "BROOKLYN"
+        }
+      ]
+    },
+    "zip_not_5_digit_nyc": {
+      "count": 0,
+      "pct": 0.0,
+      "note": "",
+      "examples": []
+    },
+    "zip_borough_mismatch": {
+      "count": 10,
+      "pct": 0.042,
+      "note": "ZIP prefix belongs to a different borough (USPS ranges)",
+      "examples": [
+        {
+          "unique_key": "56413505",
+          "incident_zip": "10463",
+          "borough": "MANHATTAN",
+          "city": "NEW YORK"
+        },
+        {
+          "unique_key": "57771368",
+          "incident_zip": "10463",
+          "borough": "MANHATTAN",
+          "city": "NEW YORK"
+        },
+        {
+          "unique_key": "58369001",
+          "incident_zip": "10463",
+          "borough": "MANHATTAN",
+          "city": "NEW YORK"
+        }
+      ]
+    },
+    "lat_lon_missing": {
+      "count": 309,
+      "pct": 1.287,
+      "note": "",
+      "examples": [
+        {
+          "unique_key": "56408061",
+          "agency": "DOT",
+          "complaint_type": "Traffic Signal Condition",
+          "incident_address": ""
+        },
+        {
+          "unique_key": "56412433",
+          "agency": "DOT",
+          "complaint_type": "Traffic Signal Condition",
+          "incident_address": ""
+        },
+        {
+          "unique_key": "56412512",
+          "agency": "NYPD",
+          "complaint_type": "Traffic",
+          "incident_address": ""
+        }
+      ]
+    },
+    "lat_lon_outside_nyc": {
+      "count": 0,
+      "pct": 0.0,
+      "note": "",
+      "examples": []
+    },
+    "duplicate_unique_key": {
+      "count": 0,
+      "pct": 0.0,
+      "note": "",
+      "examples": []
+    },
+    "near_duplicate_requests_10min": {
+      "count": 915,
+      "pct": 3.812,
+      "note": "same address + complaint + descriptor within 10 minutes; many are genuine repeat callers",
+      "examples": [
+        {
+          "unique_key": "56412531",
+          "created_date": "2023-01-01T13:08:15.000",
+          "incident_address": "700 CORTELYOU ROAD",
+          "complaint_type": "Illegal Parking",
+          "descriptor": "Blocked Sidewalk"
+        },
+        {
+          "unique_key": "56412559",
+          "created_date": "2023-01-01T02:03:15.000",
+          "incident_address": "17 AVENUE W",
+          "complaint_type": "Noise - Residential",
+          "descriptor": "Loud Music/Party"
+        },
+        {
+          "unique_key": "56412605",
+          "created_date": "2023-01-01T14:17:27.000",
+          "incident_address": "113 1 PLACE",
+          "complaint_type": "Noise - Helicopter",
+          "descriptor": "Other"
+        }
+      ]
+    },
+    "descriptor_missing": {
+      "count": 244,
+      "pct": 1.017,
+      "note": "",
+      "examples": [
+        {
+          "unique_key": "56412729",
+          "agency": "DHS",
+          "complaint_type": "Homeless Person Assistance"
+        },
+        {
+          "unique_key": "56412763",
+          "agency": "DHS",
+          "complaint_type": "Homeless Person Assistance"
+        },
+        {
+          "unique_key": "56413019",
+          "agency": "DHS",
+          "complaint_type": "Homeless Person Assistance"
+        }
+      ]
+    },
+    "resolution_missing": {
+      "count": 126,
+      "pct": 0.525,
+      "note": "",
+      "examples": [
+        {
+          "unique_key": "56412534",
+          "agency": "DSNY",
+          "status": "Closed"
+        },
+        {
+          "unique_key": "56412831",
+          "agency": "DOHMH",
+          "status": "In Progress"
+        },
+        {
+          "unique_key": "56412985",
+          "agency": "DOHMH",
+          "status": "In Progress"
+        }
+      ]
+    },
+    "closed_but_text_says_pending": {
+      "count": 829,
+      "pct": 3.454,
+      "note": "includes HPD's 'original complaint is still open' template: closed duplicates of an open complaint",
+      "examples": [
+        {
+          "unique_key": "56408676",
+          "agency": "DSNY",
+          "status": "Closed",
+          "resolution_description": "The Department of Sanitation does NOT have jurisdiction over vehicles (abandoned or otherwise) that have license plates affixed to them. Your request will be referred to the NYPD for further action."
+        },
+        {
+          "unique_key": "56410345",
+          "agency": "DSNY",
+          "status": "Closed",
+          "resolution_description": "The Department of Sanitation does NOT have jurisdiction over vehicles (abandoned or otherwise) that have license plates affixed to them. Your request will be referred to the NYPD for further action."
+        },
+        {
+          "unique_key": "56412505",
+          "agency": "HPD",
+          "status": "Closed",
+          "resolution_description": "The complaint you filed is a duplicate of a condition already reported by another tenant for a building-wide condition. The original complaint is still open. HPD may attempt to contact you to verify the correction of the condition or may conduct an inspection of your unit if the original complainant is not available for verification."
+        }
+      ]
+    },
+    "open_but_text_says_done": {
+      "count": 10,
+      "pct": 0.042,
+      "note": "",
+      "examples": [
+        {
+          "unique_key": "57765019",
+          "agency": "DCWP",
+          "status": "In Progress",
+          "resolution_description": "The Department of Consumer and Worker Protection (DCWP) sent you a complaint form.  To help you, DCWP must get the completed form and any requested documents within 30 days.  You can send requested information by email, fax, or mail. Contact information is on the complaint form.  You may also be able to submit requested information at nyc.gov/dcwp. You must enter your NYC311 Service Request number.  If you didn't receive the complaint form within 15 days from the date you filed your Service Request, call DCWP Consumer Services at (212) 487-4110. You must provide your NYC311 Service Request number.  DCWP will contact you about 30 days after getting your completed form and documents."
+        },
+        {
+          "unique_key": "57770907",
+          "agency": "DCWP",
+          "status": "In Progress",
+          "resolution_description": "The Department of Consumer and Worker Protection (DCWP) sent you a complaint form.  To help you, DCWP must get the completed form and any requested documents within 30 days.  You can send requested information by email, fax, or mail. Contact information is on the complaint form.  You may also be able to submit requested information at nyc.gov/dcwp. You must enter your NYC311 Service Request number.  If you didn't receive the complaint form within 15 days from the date you filed your Service Request, call DCWP Consumer Services at (212) 487-4110. You must provide your NYC311 Service Request number.  DCWP will contact you about 30 days after getting your completed form and documents."
+        },
+        {
+          "unique_key": "57770908",
+          "agency": "DCWP",
+          "status": "In Progress",
+          "resolution_description": "The Department of Consumer and Worker Protection (DCWP) sent you a complaint form.  To help you, DCWP must get the completed form and any requested documents within 30 days.  You can send requested information by email, fax, or mail. Contact information is on the complaint form.  You may also be able to submit requested information at nyc.gov/dcwp. You must enter your NYC311 Service Request number.  If you didn't receive the complaint form within 15 days from the date you filed your Service Request, call DCWP Consumer Services at (212) 487-4110. You must provide your NYC311 Service Request number.  DCWP will contact you about 30 days after getting your completed form and documents."
+        }
+      ]
+    },
+    "mojibake_in_text": {
+      "count": 519,
+      "pct": 2.162,
+      "note": "UTF-8 apostrophe decoded as Latin-1 ('Transportation\u00e2s')",
+      "examples": [
+        {
+          "unique_key": "56408061",
+          "agency": "DOT",
+          "resolution_description": "Service Request status for this request is available on the Department of Transportation\u00e2\u0080\u0099s website. Please click the \u00e2\u0080\u009cLearn More\u00e2\u0080\u009d link below."
+        },
+        {
+          "unique_key": "56409451",
+          "agency": "DOT",
+          "resolution_description": "Service Request status for this request is available on the Department of Transportation\u00e2\u0080\u0099s website. Please click the \u00e2\u0080\u009cLearn More\u00e2\u0080\u009d link below."
+        },
+        {
+          "unique_key": "56410624",
+          "agency": "DOT",
+          "resolution_description": "Service Request status for this request is available on the Department of Transportation\u00e2\u0080\u0099s website. Please click the \u00e2\u0080\u009cLearn More\u00e2\u0080\u009d link below."
+        }
+      ]
+    },
+    "phone_number_in_free_text": {
+      "count": 581,
+      "pct": 2.421,
+      "note": "all hits are agency hotline numbers inside templates, not personal data: a false-positive trap for PII regexes",
+      "examples": [
+        {
+          "unique_key": "56412539",
+          "agency": "DOB",
+          "resolution_description": "The Department of Buildings reviewed this complaint and closed it. If the problem still exists, please call 311 and file a new complaint. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675)."
+        },
+        {
+          "unique_key": "56412602",
+          "agency": "DEP",
+          "resolution_description": "The Department of Environmental Protection (DEP) didn't observe a violation of the NYC Air or Noise Code at the time of inspection and couldn't issue a summons.  If the problem still exists, please go to nyc.gov/311 or call 311 to file a new Service Request. If you're outside of New York City, please call (212) NEW-YORK (212-639-9675)."
+        },
+        {
+          "unique_key": "56412618",
+          "agency": "DOB",
+          "resolution_description": "The Department of Buildings reviewed this complaint and closed it. If the problem still exists, please call 311 and file a new complaint. If you are outside of New York City, please call (212) NEW-YORK (212-639-9675)."
+        }
+      ]
+    },
+    "email_in_free_text": {
+      "count": 20,
+      "pct": 0.083,
+      "note": "",
+      "examples": [
+        {
+          "unique_key": "56809284",
+          "agency": "DOHMH",
+          "resolution_description": "The NYC Health Department has responded to your service request. For inspection results, please call (212) 676-1600 or email infobfscs@health.nyc.gov to request an inspection report. This service request has been closed."
+        },
+        {
+          "unique_key": "56809548",
+          "agency": "DOHMH",
+          "resolution_description": "The NYC Health Department has responded to your service request. For inspection results, please call (212) 676-1600 or email infobfscs@health.nyc.gov to request an inspection report. This service request has been closed."
+        },
+        {
+          "unique_key": "56809582",
+          "agency": "DOHMH",
+          "resolution_description": "The NYC Health Department has responded to your service request. For inspection results, please call (212) 676-1600 or email infobfscs@health.nyc.gov to request an inspection report. This service request has been closed."
+        }
+      ]
+    }
+  },
+  "agency_null_rates": [
+    {
+      "agency": "NYPD",
+      "rows": 15507,
+      "descriptor_null": 0.0,
+      "resolution_null": 0.0,
+      "zip_null": 0.006,
+      "latlon_null": 0.007
+    },
+    {
+      "agency": "HPD",
+      "rows": 2871,
+      "descriptor_null": 0.0,
+      "resolution_null": 0.0,
+      "zip_null": 0.0,
+      "latlon_null": 0.0
+    },
+    {
+      "agency": "DSNY",
+      "rows": 1259,
+      "descriptor_null": 0.0,
+      "resolution_null": 0.024,
+      "zip_null": 0.02,
+      "latlon_null": 0.025
+    },
+    {
+      "agency": "DEP",
+      "rows": 1095,
+      "descriptor_null": 0.0,
+      "resolution_null": 0.008,
+      "zip_null": 0.001,
+      "latlon_null": 0.009
+    },
+    {
+      "agency": "DOT",
+      "rows": 1023,
+      "descriptor_null": 0.0,
+      "resolution_null": 0.0,
+      "zip_null": 0.061,
+      "latlon_null": 0.143
+    },
+    {
+      "agency": "DPR",
+      "rows": 532,
+      "descriptor_null": 0.0,
+      "resolution_null": 0.011,
+      "zip_null": 0.0,
+      "latlon_null": 0.006
+    },
+    {
+      "agency": "DOB",
+      "rows": 478,
+      "descriptor_null": 0.0,
+      "resolution_null": 0.002,
+      "zip_null": 0.004,
+      "latlon_null": 0.004
+    },
+    {
+      "agency": "DOHMH",
+      "rows": 415,
+      "descriptor_null": 0.0,
+      "resolution_null": 0.058,
+      "zip_null": 0.005,
+      "latlon_null": 0.005
+    },
+    {
+      "agency": "DHS",
+      "rows": 268,
+      "descriptor_null": 0.91,
+      "resolution_null": 0.0,
+      "zip_null": 0.302,
+      "latlon_null": 0.007
+    },
+    {
+      "agency": "EDC",
+      "rows": 244,
+      "descriptor_null": 0.0,
+      "resolution_null": 0.176,
+      "zip_null": 0.0,
+      "latlon_null": 0.0
+    },
+    {
+      "agency": "TLC",
+      "rows": 203,
+      "descriptor_null": 0.0,
+      "resolution_null": 0.064,
+      "zip_null": 0.03,
+      "latlon_null": 0.03
+    },
+    {
+      "agency": "DCWP",
+      "rows": 98,
+      "descriptor_null": 0.0,
+      "resolution_null": 0.0,
+      "zip_null": 0.01,
+      "latlon_null": 0.0
+    },
+    {
+      "agency": "DOE",
+      "rows": 6,
+      "descriptor_null": 0.0,
+      "resolution_null": 0.0,
+      "zip_null": 0.0,
+      "latlon_null": 0.0
+    },
+    {
+      "agency": "OTI",
+      "rows": 1,
+      "descriptor_null": 0.0,
+      "resolution_null": 0.0,
+      "zip_null": 0.0,
+      "latlon_null": 0.0
+    }
+  ]
+}

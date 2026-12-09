@@ -1,0 +1,575 @@
+{
+  "total_test_cases": 250,
+  "cases_by_category": {
+    "87a_marginal_relief_fy24": 22,
+    "age_and_residency": 24,
+    "deductions_and_caps": 35,
+    "finance_act_2025": 35,
+    "hra_exemption": 25,
+    "low_income_and_std_ded": 20,
+    "realistic_crossover": 23,
+    "rupee_exact_precision": 10,
+    "slab_boundaries_fy24": 20,
+    "surcharge_marginal_relief": 36
+  },
+  "plain_language_cases": 50,
+  "plain_language_holdout_cases": 20,
+  "official_itd_verified": {
+    "total": 250,
+    "exact_matches": 250
+  },
+  "deterministic_engines": {
+    "hand_coded_rules": {
+      "cases_evaluated": 250,
+      "rupee_exact_matches": 250,
+      "accuracy_pct": 100.0,
+      "failures": [],
+      "determinism_10x": true,
+      "unique_10x_outputs": 1,
+      "mean_latency_ms": 0.1,
+      "p50_latency_ms": 0.0934,
+      "p95_latency_ms": 0.1451,
+      "cost_per_1000_requests_usd": 0.0,
+      "rupee_traceable_pct": 100.0
+    },
+    "llm_compiled_rules": {
+      "cases_evaluated": 250,
+      "rupee_exact_matches": 250,
+      "accuracy_pct": 100.0,
+      "failures": [],
+      "determinism_10x": true,
+      "unique_10x_outputs": 1,
+      "mean_latency_ms": 0.0247,
+      "p50_latency_ms": 0.0209,
+      "p95_latency_ms": 0.0432,
+      "cost_per_1000_requests_usd": 0.0,
+      "rupee_traceable_pct": 0.0
+    }
+  },
+  "parsers": {
+    "deterministic_parser": {
+      "dev_50": {
+        "total_cases": 50,
+        "exact_matches": 50,
+        "accuracy_pct": 100.0,
+        "guessed_instead_of_asking": 0,
+        "silent_wrong_values": 0,
+        "by_style": {
+          "english": "15/15",
+          "hinglish": "15/15",
+          "incomplete": "10/10",
+          "contradictory": "5/5",
+          "out_of_scope": "5/5"
+        },
+        "mean_latency_ms": 0.3853,
+        "p50_latency_ms": 0.1917,
+        "p95_latency_ms": 0.3697,
+        "failures": []
+      },
+      "holdout_20": {
+        "total_cases": 20,
+        "exact_matches": 7,
+        "accuracy_pct": 35.0,
+        "guessed_instead_of_asking": 4,
+        "silent_wrong_values": 2,
+        "by_style": {
+          "english": "2/7",
+          "hinglish": "1/5",
+          "incomplete": "3/4",
+          "contradictory": "1/2",
+          "out_of_scope": "0/2"
+        },
+        "mean_latency_ms": 0.1857,
+        "p50_latency_ms": 0.183,
+        "p95_latency_ms": 0.2433,
+        "failures": [
+          "HO_01: expected complete, got needs_clarification ['age']",
+          "HO_02: expected complete, got needs_clarification ['age', 'gross_salary']",
+          "HO_03: expected complete, got needs_clarification ['basic_salary', 'hra_received', 'is_metro', 'rent_paid']",
+          "HO_04: expected complete, got complete {'financial_year': 'FY 2025-26', 'gross_salary': 2200000, 'age': 58, 'section_80c': 150000, 'section_80ccd_1b': 50}",
+          "HO_05: expected complete, got needs_clarification ['age', 'gross_salary', 'rent_paid']",
+          "HO_06: expected needs_clarification, got complete {'financial_year': 'FY 2024-25', 'gross_salary': 3000000, 'age': 45}",
+          "HO_10: expected complete, got complete {'financial_year': 'FY 2024-25', 'gross_salary': 800000, 'age': 33}",
+          "HO_11: expected needs_clarification, got complete {'financial_year': 'FY 2024-25', 'gross_salary': 1000000, 'age': 62}",
+          "HO_13: expected out_of_scope, got needs_clarification ['age']",
+          "HO_14: expected out_of_scope, got needs_clarification ['gross_salary']",
+          "HO_15: expected complete, got needs_clarification ['age']",
+          "HO_18: expected needs_clarification, got complete {'financial_year': 'FY 2024-25', 'gross_salary': 2500000, 'age': 52}",
+          "HO_20: expected needs_clarification, got complete {'financial_year': 'FY 2024-25', 'gross_salary': 700000, 'age': 26}"
+        ]
+      },
+      "cost_per_1000_requests_usd": 0.0
+    },
+    "gemini_parser": {
+      "status": "completed",
+      "model": "gemini-3.5-flash-lite",
+      "dev_50": {
+        "total_cases": 50,
+        "exact_matches": 49,
+        "accuracy_pct": 98.0,
+        "guessed_instead_of_asking": 0,
+        "silent_wrong_values": 0,
+        "by_style": {
+          "english": "15/15",
+          "hinglish": "14/15",
+          "incomplete": "10/10",
+          "contradictory": "5/5",
+          "out_of_scope": "5/5"
+        },
+        "mean_latency_ms": 1895.0136,
+        "p50_latency_ms": 1285.42,
+        "p95_latency_ms": 2312.41,
+        "failures": [
+          "PL_HI_08: expected complete, got needs_clarification ['basic_salary', 'hra_received', 'is_metro', 'rent_paid']"
+        ],
+        "mean_input_tokens": 705.4,
+        "mean_output_tokens": 247.6
+      },
+      "holdout_20": {
+        "total_cases": 20,
+        "exact_matches": 20,
+        "accuracy_pct": 100.0,
+        "guessed_instead_of_asking": 0,
+        "silent_wrong_values": 0,
+        "by_style": {
+          "english": "7/7",
+          "hinglish": "5/5",
+          "incomplete": "4/4",
+          "contradictory": "2/2",
+          "out_of_scope": "2/2"
+        },
+        "mean_latency_ms": 1229.446,
+        "p50_latency_ms": 1195.83,
+        "p95_latency_ms": 1796.97,
+        "failures": [],
+        "mean_input_tokens": 698.9,
+        "mean_output_tokens": 246.4
+      },
+      "cost_per_1000_requests_usd_payg": 0.8306
+    }
+  },
+  "llm_at_query_time": {
+    "status": "completed",
+    "model": "gemini-3.5-flash-lite",
+    "cases_evaluated": 30,
+    "rupee_exact_matches": 11,
+    "accuracy_pct": 36.67,
+    "silent_wrong_answers": 19,
+    "loud_errors": 0,
+    "wrong_answer_examples": [
+      {
+        "case_id": "FY24_DED_01",
+        "category": "deductions_and_caps",
+        "expected_old": 65000,
+        "llm_old": 65000,
+        "expected_new": 33800,
+        "llm_new": 39000
+      },
+      {
+        "case_id": "FY24_HRA_01",
+        "category": "hra_exemption",
+        "expected_old": 79560,
+        "llm_old": 78000,
+        "expected_new": 44200,
+        "llm_new": 49400
+      },
+      {
+        "case_id": "FY24_REAL_01",
+        "category": "realistic_crossover",
+        "expected_old": 23894,
+        "llm_old": 35022,
+        "expected_new": 28600,
+        "llm_new": 0
+      },
+      {
+        "case_id": "FY24_SLAB_01",
+        "category": "slab_boundaries_fy24",
+        "expected_old": 85800,
+        "llm_old": 85800,
+        "expected_new": 33800,
+        "llm_new": 39000
+      },
+      {
+        "case_id": "FY24_SUR_01",
+        "category": "surcharge_marginal_relief",
+        "expected_old": 1365000,
+        "llm_old": 1365000,
+        "expected_new": 1229800,
+        "llm_new": 1287000
+      },
+      {
+        "case_id": "FY24_87A_02",
+        "category": "87a_marginal_relief_fy24",
+        "expected_old": 54600,
+        "llm_old": 41600,
+        "expected_new": 0,
+        "llm_new": 0
+      },
+      {
+        "case_id": "FY24_AGE_02",
+        "category": "age_and_residency",
+        "expected_old": 1040,
+        "llm_old": 0,
+        "expected_new": 0,
+        "llm_new": 0
+      },
+      {
+        "case_id": "FY24_DED_02",
+        "category": "deductions_and_caps",
+        "expected_old": 54600,
+        "llm_old": 20800,
+        "expected_new": 33800,
+        "llm_new": 26000
+      },
+      {
+        "case_id": "FY24_HRA_02",
+        "category": "hra_exemption",
+        "expected_old": 79560,
+        "llm_old": 82160,
+        "expected_new": 44200,
+        "llm_new": 49400
+      },
+      {
+        "case_id": "FY24_REAL_02",
+        "category": "realistic_crossover",
+        "expected_old": 38896,
+        "llm_old": 45500,
+        "expected_new": 44200,
+        "llm_new": 46800
+      }
+    ],
+    "error_examples": [],
+    "determinism_10x": false,
+    "unique_10x_outputs": 2,
+    "det_10x_outputs": [
+      [
+        122200,
+        226200
+      ],
+      [
+        122200,
+        210600
+      ],
+      [
+        122200,
+        226200
+      ],
+      [
+        122200,
+        226200
+      ],
+      [
+        122200,
+        226200
+      ],
+      [
+        122200,
+        226200
+      ],
+      [
+        122200,
+        226200
+      ],
+      [
+        122200,
+        226200
+      ],
+      [
+        122200,
+        226200
+      ],
+      [
+        122200,
+        226200
+      ]
+    ],
+    "mean_latency_ms": 2270.443,
+    "p50_latency_ms": 2094.36,
+    "p95_latency_ms": 3400.58,
+    "mean_input_tokens": 2510.9,
+    "mean_output_tokens": 708.0,
+    "cost_per_1000_requests_usd_free_tier": 0.0,
+    "cost_per_1000_requests_usd_payg": 2.5233,
+    "self_consistent_arithmetic_pct": 90.0,
+    "rupee_traceable_pct": 0.0,
+    "traceability_note": "clause_trace is free text written by the model; amounts are not tied to clauses and cannot be verified without recomputing"
+  },
+  "one_time_compilation": {
+    "status": "completed",
+    "generated_file": "project_a\\hybrid_engine\\llm_generated_raw_fy25_26.py",
+    "compile_latency_ms": 9196.41,
+    "compile_input_tokens": 2861,
+    "compile_output_tokens": 4453,
+    "compile_cost_usd_payg": 0.011991,
+    "unreviewed_accuracy_pct_all_250": 87.6,
+    "unreviewed_runtime_errors": 0
+  },
+  "law_change": {
+    "fy25_cases": 35,
+    "hand_coded_rules": {
+      "change": "Add one TaxConfig entry; 3 fields differ from FY 2024-25: ['new_slabs', 'new_87a_limit', 'new_87a_max_rebate']",
+      "changed_fields": [
+        "new_slabs",
+        "new_87a_limit",
+        "new_87a_max_rebate"
+      ],
+      "machine_verify_ms": 3.52,
+      "updated": {
+        "cases": 35,
+        "correct": 35,
+        "silent_wrong": 0,
+        "loud_errors": 0,
+        "max_rupee_error": 0,
+        "examples": []
+      },
+      "stale_no_config_entry": {
+        "cases": 35,
+        "correct": 0,
+        "silent_wrong": 0,
+        "loud_errors": 35,
+        "max_rupee_error": 0,
+        "examples": [
+          {
+            "case_id": "FY25_FA_01",
+            "error": "KeyError: 'FY 2025-26'"
+          },
+          {
+            "case_id": "FY25_FA_02",
+            "error": "KeyError: 'FY 2025-26'"
+          }
+        ]
+      },
+      "stale_caller_sends_fy24": {
+        "cases": 35,
+        "correct": 4,
+        "silent_wrong": 31,
+        "loud_errors": 0,
+        "max_rupee_error": 131560,
+        "examples": [
+          {
+            "case_id": "FY25_FA_05",
+            "gross_salary": 800000,
+            "expected_new_tax": 0,
+            "got_new_tax": 23400
+          },
+          {
+            "case_id": "FY25_FA_06",
+            "gross_salary": 875000,
+            "expected_new_tax": 0,
+            "got_new_tax": 31200
+          },
+          {
+            "case_id": "FY25_FA_07",
+            "gross_salary": 875100,
+            "expected_new_tax": 0,
+            "got_new_tax": 31210
+          }
+        ]
+      },
+      "partial_updates": {
+        "slabs_only (87A limit/rebate left at 7L/25k)": {
+          "cases": 35,
+          "correct": 21,
+          "silent_wrong": 14,
+          "loud_errors": 0,
+          "max_rupee_error": 62400,
+          "examples": [
+            {
+              "case_id": "FY25_FA_05",
+              "gross_salary": 800000,
+              "expected_new_tax": 0,
+              "got_new_tax": 16900
+            },
+            {
+              "case_id": "FY25_FA_06",
+              "gross_salary": 875000,
+              "expected_new_tax": 0,
+              "got_new_tax": 20800
+            },
+            {
+              "case_id": "FY25_FA_07",
+              "gross_salary": 875100,
+              "expected_new_tax": 0,
+              "got_new_tax": 20810
+            }
+          ]
+        },
+        "rebate_only (slabs left at FY24-25)": {
+          "cases": 35,
+          "correct": 15,
+          "silent_wrong": 20,
+          "loud_errors": 0,
+          "max_rupee_error": 131560,
+          "examples": [
+            {
+              "case_id": "FY25_FA_09",
+              "gross_salary": 1200000,
+              "expected_new_tax": 0,
+              "got_new_tax": 9100
+            },
+            {
+              "case_id": "FY25_FA_10",
+              "gross_salary": 1274900,
+              "expected_new_tax": 0,
+              "got_new_tax": 20784
+            },
+            {
+              "case_id": "FY25_FA_11",
+              "gross_salary": 1275000,
+              "expected_new_tax": 0,
+              "got_new_tax": 20800
+            }
+          ]
+        },
+        "limit_only (max rebate left at 25k)": {
+          "cases": 35,
+          "correct": 31,
+          "silent_wrong": 4,
+          "loud_errors": 0,
+          "max_rupee_error": 36400,
+          "examples": [
+            {
+              "case_id": "FY25_FA_08",
+              "gross_salary": 1000000,
+              "expected_new_tax": 0,
+              "got_new_tax": 7800
+            },
+            {
+              "case_id": "FY25_FA_09",
+              "gross_salary": 1200000,
+              "expected_new_tax": 0,
+              "got_new_tax": 28600
+            },
+            {
+              "case_id": "FY25_FA_10",
+              "gross_salary": 1274900,
+              "expected_new_tax": 0,
+              "got_new_tax": 36389
+            }
+          ]
+        }
+      }
+    },
+    "llm_compiled_rules": {
+      "change": "Re-run compile_rules_with_llm on FY 2025-26 text, diff against reviewed module, review, re-test",
+      "updated": {
+        "cases": 35,
+        "correct": 35,
+        "silent_wrong": 0,
+        "loud_errors": 0,
+        "max_rupee_error": 0,
+        "examples": []
+      },
+      "stale_module_compiled_for_fy24": {
+        "cases": 35,
+        "correct": 4,
+        "silent_wrong": 31,
+        "loud_errors": 0,
+        "max_rupee_error": 131560,
+        "examples": [
+          {
+            "case_id": "FY25_FA_05",
+            "gross_salary": 800000,
+            "expected_new_tax": 0,
+            "got_new_tax": 23400
+          },
+          {
+            "case_id": "FY25_FA_06",
+            "gross_salary": 875000,
+            "expected_new_tax": 0,
+            "got_new_tax": 31200
+          },
+          {
+            "case_id": "FY25_FA_07",
+            "gross_salary": 875100,
+            "expected_new_tax": 0,
+            "got_new_tax": 31210
+          }
+        ]
+      },
+      "unknown_fy_passed_in": {
+        "cases": 35,
+        "correct": 0,
+        "silent_wrong": 0,
+        "loud_errors": 35,
+        "max_rupee_error": 0,
+        "examples": [
+          {
+            "case_id": "FY25_FA_01",
+            "error": "ValueError: No compiled rules for FY 2026-27"
+          },
+          {
+            "case_id": "FY25_FA_02",
+            "error": "ValueError: No compiled rules for FY 2026-27"
+          }
+        ]
+      }
+    },
+    "llm_at_query_time": {
+      "change": "Append 18 lines (1113 chars) of Finance Act 2025 text to the prompt; no code change",
+      "status": "completed",
+      "updated": {
+        "cases": 8,
+        "correct": 5,
+        "silent_wrong": 3,
+        "loud_errors": 0,
+        "max_rupee_error": 50700,
+        "examples": [
+          {
+            "case_id": "FY25_FA_04",
+            "gross_salary": 600000,
+            "expected_new_tax": 0,
+            "got_new_tax": 0
+          },
+          {
+            "case_id": "FY25_FA_07",
+            "gross_salary": 875100,
+            "expected_new_tax": 0,
+            "got_new_tax": 41605
+          },
+          {
+            "case_id": "FY25_FA_08",
+            "gross_salary": 1000000,
+            "expected_new_tax": 0,
+            "got_new_tax": 48100
+          }
+        ]
+      },
+      "stale_prompt_fy24_text": {
+        "cases": 8,
+        "correct": 3,
+        "silent_wrong": 5,
+        "loud_errors": 0,
+        "max_rupee_error": 52000,
+        "examples": [
+          {
+            "case_id": "FY25_FA_04",
+            "gross_salary": 600000,
+            "expected_new_tax": 0,
+            "got_new_tax": 0
+          },
+          {
+            "case_id": "FY25_FA_05",
+            "gross_salary": 800000,
+            "expected_new_tax": 0,
+            "got_new_tax": 26000
+          },
+          {
+            "case_id": "FY25_FA_06",
+            "gross_salary": 875000,
+            "expected_new_tax": 0,
+            "got_new_tax": 36400
+          }
+        ]
+      }
+    }
+  },
+  "llm_usage_total": {
+    "total_calls": 111,
+    "total_input_tokens": 152337,
+    "total_output_tokens": 52533,
+    "avg_latency_ms": 2029.83,
+    "free_tier_cost_usd": 0.0,
+    "projected_payg_cost_usd": 0.177034
+  }
+}

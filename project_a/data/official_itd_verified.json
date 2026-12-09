@@ -1,0 +1,2508 @@
+{
+  "source": "Income Tax Department e-Filing calculator code (itdcalc.js, static.incometax.gov.in), run headlessly in Node",
+  "total_verified": 250,
+  "exact_matches": 250,
+  "mismatches": [],
+  "cases": [
+    {
+      "case_id": "FY24_LOW_01",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 0,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_02",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 25000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_03",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 50000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_04",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 75000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_05",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 100000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_06",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 250000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_07",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 300000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_08",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 300001,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_09",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 350000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_10",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 375000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_11",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 375010,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_12",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 400000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_13",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 450000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_14",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 500000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_15",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 549990,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_16",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 550000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_17",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 550010,
+      "itd_old_tax": 13002,
+      "expected_old_tax": 13002,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_18",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 550100,
+      "itd_old_tax": 13020,
+      "expected_old_tax": 13020,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_19",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 560000,
+      "itd_old_tax": 15080,
+      "expected_old_tax": 15080,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_LOW_20",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 600000,
+      "itd_old_tax": 23400,
+      "expected_old_tax": 23400,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_01",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 700000,
+      "itd_old_tax": 44200,
+      "expected_old_tax": 44200,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_02",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 750000,
+      "itd_old_tax": 54600,
+      "expected_old_tax": 54600,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_03",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 774000,
+      "itd_old_tax": 59592,
+      "expected_old_tax": 59592,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_04",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 774990,
+      "itd_old_tax": 59797,
+      "expected_old_tax": 59797,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_05",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 775000,
+      "itd_old_tax": 59800,
+      "expected_old_tax": 59800,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_06",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 775001,
+      "itd_old_tax": 59800,
+      "expected_old_tax": 59800,
+      "itd_new_tax": 1,
+      "expected_new_tax": 1,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_07",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 775010,
+      "itd_old_tax": 59802,
+      "expected_old_tax": 59802,
+      "itd_new_tax": 10,
+      "expected_new_tax": 10,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_08",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 775100,
+      "itd_old_tax": 59820,
+      "expected_old_tax": 59820,
+      "itd_new_tax": 104,
+      "expected_new_tax": 104,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_09",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 775500,
+      "itd_old_tax": 59904,
+      "expected_old_tax": 59904,
+      "itd_new_tax": 520,
+      "expected_new_tax": 520,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_10",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 776000,
+      "itd_old_tax": 60008,
+      "expected_old_tax": 60008,
+      "itd_new_tax": 1040,
+      "expected_new_tax": 1040,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_11",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 777500,
+      "itd_old_tax": 60320,
+      "expected_old_tax": 60320,
+      "itd_new_tax": 2600,
+      "expected_new_tax": 2600,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_12",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 780000,
+      "itd_old_tax": 60840,
+      "expected_old_tax": 60840,
+      "itd_new_tax": 5200,
+      "expected_new_tax": 5200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_13",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 785000,
+      "itd_old_tax": 61880,
+      "expected_old_tax": 61880,
+      "itd_new_tax": 10400,
+      "expected_new_tax": 10400,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_14",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 790000,
+      "itd_old_tax": 62920,
+      "expected_old_tax": 62920,
+      "itd_new_tax": 15600,
+      "expected_new_tax": 15600,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_15",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 795000,
+      "itd_old_tax": 63960,
+      "expected_old_tax": 63960,
+      "itd_new_tax": 20800,
+      "expected_new_tax": 20800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_16",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 797000,
+      "itd_old_tax": 64376,
+      "expected_old_tax": 64376,
+      "itd_new_tax": 22880,
+      "expected_new_tax": 22880,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_17",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 797220,
+      "itd_old_tax": 64421,
+      "expected_old_tax": 64421,
+      "itd_new_tax": 23108,
+      "expected_new_tax": 23108,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_18",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 797230,
+      "itd_old_tax": 64423,
+      "expected_old_tax": 64423,
+      "itd_new_tax": 23111,
+      "expected_new_tax": 23111,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_19",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 798000,
+      "itd_old_tax": 64584,
+      "expected_old_tax": 64584,
+      "itd_new_tax": 23192,
+      "expected_new_tax": 23192,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_20",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 800000,
+      "itd_old_tax": 65000,
+      "expected_old_tax": 65000,
+      "itd_new_tax": 23400,
+      "expected_new_tax": 23400,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_21",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 825000,
+      "itd_old_tax": 70200,
+      "expected_old_tax": 70200,
+      "itd_new_tax": 26000,
+      "expected_new_tax": 26000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_87A_22",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 850000,
+      "itd_old_tax": 75400,
+      "expected_old_tax": 75400,
+      "itd_new_tax": 28600,
+      "expected_new_tax": 28600,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_01",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 900000,
+      "itd_old_tax": 85800,
+      "expected_old_tax": 85800,
+      "itd_new_tax": 33800,
+      "expected_new_tax": 33800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_02",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 950000,
+      "itd_old_tax": 96200,
+      "expected_old_tax": 96200,
+      "itd_new_tax": 39000,
+      "expected_new_tax": 39000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_03",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1000000,
+      "itd_old_tax": 106600,
+      "expected_old_tax": 106600,
+      "itd_new_tax": 44200,
+      "expected_new_tax": 44200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_04",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1050000,
+      "itd_old_tax": 117000,
+      "expected_old_tax": 117000,
+      "itd_new_tax": 49400,
+      "expected_new_tax": 49400,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_05",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1074900,
+      "itd_old_tax": 124768,
+      "expected_old_tax": 124768,
+      "itd_new_tax": 51989,
+      "expected_new_tax": 51989,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_06",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1075000,
+      "itd_old_tax": 124800,
+      "expected_old_tax": 124800,
+      "itd_new_tax": 52000,
+      "expected_new_tax": 52000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_07",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1075100,
+      "itd_old_tax": 124831,
+      "expected_old_tax": 124831,
+      "itd_new_tax": 52015,
+      "expected_new_tax": 52015,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_08",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1100000,
+      "itd_old_tax": 132600,
+      "expected_old_tax": 132600,
+      "itd_new_tax": 55900,
+      "expected_new_tax": 55900,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_09",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1200000,
+      "itd_old_tax": 163800,
+      "expected_old_tax": 163800,
+      "itd_new_tax": 71500,
+      "expected_new_tax": 71500,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_10",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1274900,
+      "itd_old_tax": 187168,
+      "expected_old_tax": 187168,
+      "itd_new_tax": 83184,
+      "expected_new_tax": 83184,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_11",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1275000,
+      "itd_old_tax": 187200,
+      "expected_old_tax": 187200,
+      "itd_new_tax": 83200,
+      "expected_new_tax": 83200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_12",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1275100,
+      "itd_old_tax": 187231,
+      "expected_old_tax": 187231,
+      "itd_new_tax": 83220,
+      "expected_new_tax": 83220,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_13",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1350000,
+      "itd_old_tax": 210600,
+      "expected_old_tax": 210600,
+      "itd_new_tax": 98800,
+      "expected_new_tax": 98800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_14",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1450000,
+      "itd_old_tax": 241800,
+      "expected_old_tax": 241800,
+      "itd_new_tax": 119600,
+      "expected_new_tax": 119600,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_15",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1500000,
+      "itd_old_tax": 257400,
+      "expected_old_tax": 257400,
+      "itd_new_tax": 130000,
+      "expected_new_tax": 130000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_16",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1574900,
+      "itd_old_tax": 280768,
+      "expected_old_tax": 280768,
+      "itd_new_tax": 145579,
+      "expected_new_tax": 145579,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_17",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1575000,
+      "itd_old_tax": 280800,
+      "expected_old_tax": 280800,
+      "itd_new_tax": 145600,
+      "expected_new_tax": 145600,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_18",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1575100,
+      "itd_old_tax": 280831,
+      "expected_old_tax": 280831,
+      "itd_new_tax": 145631,
+      "expected_new_tax": 145631,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_19",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1800000,
+      "itd_old_tax": 351000,
+      "expected_old_tax": 351000,
+      "itd_new_tax": 215800,
+      "expected_new_tax": 215800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SLAB_20",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2500000,
+      "itd_old_tax": 569400,
+      "expected_old_tax": 569400,
+      "itd_new_tax": 434200,
+      "expected_new_tax": 434200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_01",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1000000,
+      "itd_old_tax": 79560,
+      "expected_old_tax": 79560,
+      "itd_new_tax": 44200,
+      "expected_new_tax": 44200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_02",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1000000,
+      "itd_old_tax": 79560,
+      "expected_old_tax": 79560,
+      "itd_new_tax": 44200,
+      "expected_new_tax": 44200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_03",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1000000,
+      "itd_old_tax": 54600,
+      "expected_old_tax": 54600,
+      "itd_new_tax": 44200,
+      "expected_new_tax": 44200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_04",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1000000,
+      "itd_old_tax": 65000,
+      "expected_old_tax": 65000,
+      "itd_new_tax": 44200,
+      "expected_new_tax": 44200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_05",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1000000,
+      "itd_old_tax": 44200,
+      "expected_old_tax": 44200,
+      "itd_new_tax": 44200,
+      "expected_new_tax": 44200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_06",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1000000,
+      "itd_old_tax": 56680,
+      "expected_old_tax": 56680,
+      "itd_new_tax": 44200,
+      "expected_new_tax": 44200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_07",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1200000,
+      "itd_old_tax": 163800,
+      "expected_old_tax": 163800,
+      "itd_new_tax": 71500,
+      "expected_new_tax": 71500,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_08",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1200000,
+      "itd_old_tax": 163800,
+      "expected_old_tax": 163800,
+      "itd_new_tax": 71500,
+      "expected_new_tax": 71500,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_09",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1200000,
+      "itd_old_tax": 163800,
+      "expected_old_tax": 163800,
+      "itd_new_tax": 71500,
+      "expected_new_tax": 71500,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_10",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1200000,
+      "itd_old_tax": 163800,
+      "expected_old_tax": 163800,
+      "itd_new_tax": 71500,
+      "expected_new_tax": 71500,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_11",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1500000,
+      "itd_old_tax": 140400,
+      "expected_old_tax": 140400,
+      "itd_new_tax": 130000,
+      "expected_new_tax": 130000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_12",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1500000,
+      "itd_old_tax": 163800,
+      "expected_old_tax": 163800,
+      "itd_new_tax": 130000,
+      "expected_new_tax": 130000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_13",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1800000,
+      "itd_old_tax": 285480,
+      "expected_old_tax": 285480,
+      "itd_new_tax": 215800,
+      "expected_new_tax": 215800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_14",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2000000,
+      "itd_old_tax": 257400,
+      "expected_old_tax": 257400,
+      "itd_new_tax": 278200,
+      "expected_new_tax": 278200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_15",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2000000,
+      "itd_old_tax": 288600,
+      "expected_old_tax": 288600,
+      "itd_new_tax": 278200,
+      "expected_new_tax": 278200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_16",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 800000,
+      "itd_old_tax": 35880,
+      "expected_old_tax": 35880,
+      "itd_new_tax": 23400,
+      "expected_new_tax": 23400,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_17",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 800000,
+      "itd_old_tax": 35880,
+      "expected_old_tax": 35880,
+      "itd_new_tax": 23400,
+      "expected_new_tax": 23400,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_18",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 900000,
+      "itd_old_tax": 46280,
+      "expected_old_tax": 46280,
+      "itd_new_tax": 33800,
+      "expected_new_tax": 33800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_19",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 900000,
+      "itd_old_tax": 46280,
+      "expected_old_tax": 46280,
+      "itd_new_tax": 33800,
+      "expected_new_tax": 33800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_20",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2400000,
+      "itd_old_tax": 351000,
+      "expected_old_tax": 351000,
+      "itd_new_tax": 403000,
+      "expected_new_tax": 403000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_21",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2400000,
+      "itd_old_tax": 388440,
+      "expected_old_tax": 388440,
+      "itd_new_tax": 403000,
+      "expected_new_tax": 403000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_22",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 600000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_23",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 700000,
+      "itd_old_tax": 20280,
+      "expected_old_tax": 20280,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_24",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1100000,
+      "itd_old_tax": 97240,
+      "expected_old_tax": 97240,
+      "itd_new_tax": 55900,
+      "expected_new_tax": 55900,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_HRA_25",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1600000,
+      "itd_old_tax": 188760,
+      "expected_old_tax": 188760,
+      "itd_new_tax": 153400,
+      "expected_new_tax": 153400,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_01",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 900000,
+      "itd_old_tax": 65000,
+      "expected_old_tax": 65000,
+      "itd_new_tax": 33800,
+      "expected_new_tax": 33800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_02",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 900000,
+      "itd_old_tax": 54600,
+      "expected_old_tax": 54600,
+      "itd_new_tax": 33800,
+      "expected_new_tax": 33800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_03",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 900000,
+      "itd_old_tax": 54600,
+      "expected_old_tax": 54600,
+      "itd_new_tax": 33800,
+      "expected_new_tax": 33800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_04",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1000000,
+      "itd_old_tax": 69160,
+      "expected_old_tax": 69160,
+      "itd_new_tax": 44200,
+      "expected_new_tax": 44200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_05",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1000000,
+      "itd_old_tax": 65000,
+      "expected_old_tax": 65000,
+      "itd_new_tax": 44200,
+      "expected_new_tax": 44200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_06",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1000000,
+      "itd_old_tax": 65000,
+      "expected_old_tax": 65000,
+      "itd_new_tax": 44200,
+      "expected_new_tax": 44200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_07",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1100000,
+      "itd_old_tax": 124800,
+      "expected_old_tax": 124800,
+      "itd_new_tax": 55900,
+      "expected_new_tax": 55900,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_08",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1100000,
+      "itd_old_tax": 124800,
+      "expected_old_tax": 124800,
+      "itd_new_tax": 55900,
+      "expected_new_tax": 55900,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_09",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1100000,
+      "itd_old_tax": 117520,
+      "expected_old_tax": 117520,
+      "itd_new_tax": 55900,
+      "expected_new_tax": 55900,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_10",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1100000,
+      "itd_old_tax": 114400,
+      "expected_old_tax": 114400,
+      "itd_new_tax": 55900,
+      "expected_new_tax": 55900,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_11",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1100000,
+      "itd_old_tax": 117000,
+      "expected_old_tax": 117000,
+      "itd_new_tax": 55900,
+      "expected_new_tax": 55900,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_12",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1100000,
+      "itd_old_tax": 117000,
+      "expected_old_tax": 117000,
+      "itd_new_tax": 55900,
+      "expected_new_tax": 55900,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_13",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1100000,
+      "itd_old_tax": 111800,
+      "expected_old_tax": 111800,
+      "itd_new_tax": 55900,
+      "expected_new_tax": 55900,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_14",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1100000,
+      "itd_old_tax": 111800,
+      "expected_old_tax": 111800,
+      "itd_new_tax": 55900,
+      "expected_new_tax": 55900,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_15",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1100000,
+      "itd_old_tax": 104000,
+      "expected_old_tax": 104000,
+      "itd_new_tax": 55900,
+      "expected_new_tax": 55900,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_16",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1200000,
+      "itd_old_tax": 117000,
+      "expected_old_tax": 117000,
+      "itd_new_tax": 71500,
+      "expected_new_tax": 71500,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_17",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1200000,
+      "itd_old_tax": 106600,
+      "expected_old_tax": 106600,
+      "itd_new_tax": 71500,
+      "expected_new_tax": 71500,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_18",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1200000,
+      "itd_old_tax": 106600,
+      "expected_old_tax": 106600,
+      "itd_new_tax": 71500,
+      "expected_new_tax": 71500,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_19",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 400000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_20",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 220000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_21",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1500000,
+      "itd_old_tax": 111800,
+      "expected_old_tax": 111800,
+      "itd_new_tax": 130000,
+      "expected_new_tax": 130000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_22",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1800000,
+      "itd_old_tax": 202800,
+      "expected_old_tax": 202800,
+      "itd_new_tax": 215800,
+      "expected_new_tax": 215800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_23",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2200000,
+      "itd_old_tax": 327600,
+      "expected_old_tax": 327600,
+      "itd_new_tax": 340600,
+      "expected_new_tax": 340600,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_24",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 3000000,
+      "itd_old_tax": 577200,
+      "expected_old_tax": 577200,
+      "itd_new_tax": 590200,
+      "expected_new_tax": 590200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_25",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 750000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_26",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 800000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 23400,
+      "expected_new_tax": 23400,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_27",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 950000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 39000,
+      "expected_new_tax": 39000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_28",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1000000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 44200,
+      "expected_new_tax": 44200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_29",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1300000,
+      "itd_old_tax": 70200,
+      "expected_old_tax": 70200,
+      "itd_new_tax": 88400,
+      "expected_new_tax": 88400,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_30",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1400000,
+      "itd_old_tax": 83200,
+      "expected_old_tax": 83200,
+      "itd_new_tax": 109200,
+      "expected_new_tax": 109200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_31",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1600000,
+      "itd_old_tax": 119600,
+      "expected_old_tax": 119600,
+      "itd_new_tax": 153400,
+      "expected_new_tax": 153400,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_32",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1050000,
+      "itd_old_tax": 39000,
+      "expected_old_tax": 39000,
+      "itd_new_tax": 49400,
+      "expected_new_tax": 49400,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_33",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1150000,
+      "itd_old_tax": 56680,
+      "expected_old_tax": 56680,
+      "itd_new_tax": 63700,
+      "expected_new_tax": 63700,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_34",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1750000,
+      "itd_old_tax": 195000,
+      "expected_old_tax": 195000,
+      "itd_new_tax": 200200,
+      "expected_new_tax": 200200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_DED_35",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2500000,
+      "itd_old_tax": 421200,
+      "expected_old_tax": 421200,
+      "itd_new_tax": 434200,
+      "expected_new_tax": 434200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_01",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 320000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_02",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 320000,
+      "itd_old_tax": 1040,
+      "expected_old_tax": 1040,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_03",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 520000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_04",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 520000,
+      "itd_old_tax": 11440,
+      "expected_old_tax": 11440,
+      "itd_new_tax": 7540,
+      "expected_new_tax": 7540,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_05",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 550000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_06",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 550000,
+      "itd_old_tax": 13000,
+      "expected_old_tax": 13000,
+      "itd_new_tax": 9100,
+      "expected_new_tax": 9100,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_07",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 600000,
+      "itd_old_tax": 20800,
+      "expected_old_tax": 20800,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_08",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 600000,
+      "itd_old_tax": 23400,
+      "expected_old_tax": 23400,
+      "itd_new_tax": 11700,
+      "expected_new_tax": 11700,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_09",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 600000,
+      "itd_old_tax": 10400,
+      "expected_old_tax": 10400,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_10",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 600000,
+      "itd_old_tax": 23400,
+      "expected_old_tax": 23400,
+      "itd_new_tax": 11700,
+      "expected_new_tax": 11700,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_11",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 550000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_12",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 550000,
+      "itd_old_tax": 13000,
+      "expected_old_tax": 13000,
+      "itd_new_tax": 9100,
+      "expected_new_tax": 9100,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_13",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 775000,
+      "itd_old_tax": 59800,
+      "expected_old_tax": 59800,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_14",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 775000,
+      "itd_old_tax": 59800,
+      "expected_old_tax": 59800,
+      "itd_new_tax": 20800,
+      "expected_new_tax": 20800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_15",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 775000,
+      "itd_old_tax": 57200,
+      "expected_old_tax": 57200,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_16",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 775000,
+      "itd_old_tax": 59800,
+      "expected_old_tax": 59800,
+      "itd_new_tax": 20800,
+      "expected_new_tax": 20800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_17",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 775000,
+      "itd_old_tax": 46800,
+      "expected_old_tax": 46800,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_18",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 775000,
+      "itd_old_tax": 59800,
+      "expected_old_tax": 59800,
+      "itd_new_tax": 20800,
+      "expected_new_tax": 20800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_19",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1200000,
+      "itd_old_tax": 161200,
+      "expected_old_tax": 161200,
+      "itd_new_tax": 71500,
+      "expected_new_tax": 71500,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_20",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1200000,
+      "itd_old_tax": 163800,
+      "expected_old_tax": 163800,
+      "itd_new_tax": 71500,
+      "expected_new_tax": 71500,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_21",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1200000,
+      "itd_old_tax": 150800,
+      "expected_old_tax": 150800,
+      "itd_new_tax": 71500,
+      "expected_new_tax": 71500,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_22",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1200000,
+      "itd_old_tax": 163800,
+      "expected_old_tax": 163800,
+      "itd_new_tax": 71500,
+      "expected_new_tax": 71500,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_23",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2500000,
+      "itd_old_tax": 556400,
+      "expected_old_tax": 556400,
+      "itd_new_tax": 434200,
+      "expected_new_tax": 434200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_AGE_24",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2500000,
+      "itd_old_tax": 569400,
+      "expected_old_tax": 569400,
+      "itd_new_tax": 434200,
+      "expected_new_tax": 434200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_01",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 5050000,
+      "itd_old_tax": 1365000,
+      "expected_old_tax": 1365000,
+      "itd_new_tax": 1229800,
+      "expected_new_tax": 1229800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_02",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 5075000,
+      "itd_old_tax": 1391000,
+      "expected_old_tax": 1391000,
+      "itd_new_tax": 1237600,
+      "expected_new_tax": 1237600,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_03",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 5075100,
+      "itd_old_tax": 1391104,
+      "expected_old_tax": 1391104,
+      "itd_new_tax": 1237704,
+      "expected_new_tax": 1237704,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_04",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 5080000,
+      "itd_old_tax": 1396200,
+      "expected_old_tax": 1396200,
+      "itd_new_tax": 1242800,
+      "expected_new_tax": 1242800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_05",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 5100000,
+      "itd_old_tax": 1417000,
+      "expected_old_tax": 1417000,
+      "itd_new_tax": 1263600,
+      "expected_new_tax": 1263600,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_06",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 5150000,
+      "itd_old_tax": 1469000,
+      "expected_old_tax": 1469000,
+      "itd_new_tax": 1315600,
+      "expected_new_tax": 1315600,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_07",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 5200000,
+      "itd_old_tax": 1521000,
+      "expected_old_tax": 1521000,
+      "itd_new_tax": 1367600,
+      "expected_new_tax": 1367600,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_08",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 5275000,
+      "itd_old_tax": 1578720,
+      "expected_old_tax": 1578720,
+      "itd_new_tax": 1430000,
+      "expected_new_tax": 1430000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_09",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 5500000,
+      "itd_old_tax": 1655940,
+      "expected_old_tax": 1655940,
+      "itd_new_tax": 1507220,
+      "expected_new_tax": 1507220,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_10",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 10050000,
+      "itd_old_tax": 3217500,
+      "expected_old_tax": 3217500,
+      "itd_new_tax": 3068780,
+      "expected_new_tax": 3068780,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_11",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 10075000,
+      "itd_old_tax": 3243500,
+      "expected_old_tax": 3243500,
+      "itd_new_tax": 3077360,
+      "expected_new_tax": 3077360,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_12",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 10075100,
+      "itd_old_tax": 3243604,
+      "expected_old_tax": 3243604,
+      "itd_new_tax": 3077464,
+      "expected_new_tax": 3077464,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_13",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 10100000,
+      "itd_old_tax": 3269500,
+      "expected_old_tax": 3269500,
+      "itd_new_tax": 3103360,
+      "expected_new_tax": 3103360,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_14",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 10175000,
+      "itd_old_tax": 3347500,
+      "expected_old_tax": 3347500,
+      "itd_new_tax": 3181360,
+      "expected_new_tax": 3181360,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_15",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 10300000,
+      "itd_old_tax": 3453450,
+      "expected_old_tax": 3453450,
+      "itd_new_tax": 3297970,
+      "expected_new_tax": 3297970,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_16",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 10500000,
+      "itd_old_tax": 3525210,
+      "expected_old_tax": 3525210,
+      "itd_new_tax": 3369730,
+      "expected_new_tax": 3369730,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_17",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 11000000,
+      "itd_old_tax": 3704610,
+      "expected_old_tax": 3704610,
+      "itd_new_tax": 3549130,
+      "expected_new_tax": 3549130,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_18",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 15000000,
+      "itd_old_tax": 5139810,
+      "expected_old_tax": 5139810,
+      "itd_new_tax": 4984330,
+      "expected_new_tax": 4984330,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_19",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 20050000,
+      "itd_old_tax": 6951750,
+      "expected_old_tax": 6951750,
+      "itd_new_tax": 6796270,
+      "expected_new_tax": 6796270,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_20",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 20075000,
+      "itd_old_tax": 6977750,
+      "expected_old_tax": 6977750,
+      "itd_new_tax": 6805240,
+      "expected_new_tax": 6805240,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_21",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 20100000,
+      "itd_old_tax": 7003750,
+      "expected_old_tax": 7003750,
+      "itd_new_tax": 6831240,
+      "expected_new_tax": 6831240,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_22",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 20275000,
+      "itd_old_tax": 7185750,
+      "expected_old_tax": 7185750,
+      "itd_new_tax": 7013240,
+      "expected_new_tax": 7013240,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_23",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 20500000,
+      "itd_old_tax": 7419750,
+      "expected_old_tax": 7419750,
+      "itd_new_tax": 7247240,
+      "expected_new_tax": 7247240,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_24",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 21000000,
+      "itd_old_tax": 7926750,
+      "expected_old_tax": 7926750,
+      "itd_new_tax": 7757750,
+      "expected_new_tax": 7757750,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_25",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 22000000,
+      "itd_old_tax": 8316750,
+      "expected_old_tax": 8316750,
+      "itd_new_tax": 8147750,
+      "expected_new_tax": 8147750,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_26",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 35000000,
+      "itd_old_tax": 13386750,
+      "expected_old_tax": 13386750,
+      "itd_new_tax": 13217750,
+      "expected_new_tax": 13217750,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_27",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 50050000,
+      "itd_old_tax": 19256250,
+      "expected_old_tax": 19256250,
+      "itd_new_tax": 19087250,
+      "expected_new_tax": 19087250,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_28",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 50075000,
+      "itd_old_tax": 19282250,
+      "expected_old_tax": 19282250,
+      "itd_new_tax": 19097000,
+      "expected_new_tax": 19097000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_29",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 50100000,
+      "itd_old_tax": 19308250,
+      "expected_old_tax": 19308250,
+      "itd_new_tax": 19106750,
+      "expected_new_tax": 19106750,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_30",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 50575000,
+      "itd_old_tax": 19802250,
+      "expected_old_tax": 19802250,
+      "itd_new_tax": 19292000,
+      "expected_new_tax": 19292000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_31",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 51500000,
+      "itd_old_tax": 20764250,
+      "expected_old_tax": 20764250,
+      "itd_new_tax": 19652750,
+      "expected_new_tax": 19652750,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_32",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 52500000,
+      "itd_old_tax": 21804250,
+      "expected_old_tax": 21804250,
+      "itd_new_tax": 20042750,
+      "expected_new_tax": 20042750,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_33",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 55000000,
+      "itd_old_tax": 23220678,
+      "expected_old_tax": 23220678,
+      "itd_new_tax": 21017750,
+      "expected_new_tax": 21017750,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_34",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 60000000,
+      "itd_old_tax": 25357878,
+      "expected_old_tax": 25357878,
+      "itd_new_tax": 22967750,
+      "expected_new_tax": 22967750,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_35",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 75000000,
+      "itd_old_tax": 31769478,
+      "expected_old_tax": 31769478,
+      "itd_new_tax": 28817750,
+      "expected_new_tax": 28817750,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_SUR_36",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 100000000,
+      "itd_old_tax": 42455478,
+      "expected_old_tax": 42455478,
+      "itd_new_tax": 38567750,
+      "expected_new_tax": 38567750,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_01",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 850000,
+      "itd_old_tax": 23894,
+      "expected_old_tax": 23894,
+      "itd_new_tax": 28600,
+      "expected_new_tax": 28600,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_02",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1000000,
+      "itd_old_tax": 38896,
+      "expected_old_tax": 38896,
+      "itd_new_tax": 44200,
+      "expected_new_tax": 44200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_03",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1150000,
+      "itd_old_tax": 30186,
+      "expected_old_tax": 30186,
+      "itd_new_tax": 63700,
+      "expected_new_tax": 63700,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_04",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1300000,
+      "itd_old_tax": 82836,
+      "expected_old_tax": 82836,
+      "itd_new_tax": 88400,
+      "expected_new_tax": 88400,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_05",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1450000,
+      "itd_old_tax": 128504,
+      "expected_old_tax": 128504,
+      "itd_new_tax": 119600,
+      "expected_new_tax": 119600,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_06",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1600000,
+      "itd_old_tax": 101816,
+      "expected_old_tax": 101816,
+      "itd_new_tax": 153400,
+      "expected_new_tax": 153400,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_07",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1750000,
+      "itd_old_tax": 211574,
+      "expected_old_tax": 211574,
+      "itd_new_tax": 200200,
+      "expected_new_tax": 200200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_08",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1900000,
+      "itd_old_tax": 231894,
+      "expected_old_tax": 231894,
+      "itd_new_tax": 247000,
+      "expected_new_tax": 247000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_09",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2050000,
+      "itd_old_tax": 232244,
+      "expected_old_tax": 232244,
+      "itd_new_tax": 293800,
+      "expected_new_tax": 293800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_10",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2200000,
+      "itd_old_tax": 322764,
+      "expected_old_tax": 322764,
+      "itd_new_tax": 340600,
+      "expected_new_tax": 340600,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_11",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2350000,
+      "itd_old_tax": 377714,
+      "expected_old_tax": 377714,
+      "itd_new_tax": 387400,
+      "expected_new_tax": 387400,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_12",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2500000,
+      "itd_old_tax": 335634,
+      "expected_old_tax": 335634,
+      "itd_new_tax": 434200,
+      "expected_new_tax": 434200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_13",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2650000,
+      "itd_old_tax": 460784,
+      "expected_old_tax": 460784,
+      "itd_new_tax": 481000,
+      "expected_new_tax": 481000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_14",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2800000,
+      "itd_old_tax": 488904,
+      "expected_old_tax": 488904,
+      "itd_new_tax": 527800,
+      "expected_new_tax": 527800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_15",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2950000,
+      "itd_old_tax": 481454,
+      "expected_old_tax": 481454,
+      "itd_new_tax": 574600,
+      "expected_new_tax": 574600,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_16",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 3100000,
+      "itd_old_tax": 564174,
+      "expected_old_tax": 564174,
+      "itd_new_tax": 621400,
+      "expected_new_tax": 621400,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_17",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 3250000,
+      "itd_old_tax": 626924,
+      "expected_old_tax": 626924,
+      "itd_new_tax": 668200,
+      "expected_new_tax": 668200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_18",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 3400000,
+      "itd_old_tax": 592644,
+      "expected_old_tax": 592644,
+      "itd_new_tax": 715000,
+      "expected_new_tax": 715000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_19",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 3550000,
+      "itd_old_tax": 709994,
+      "expected_old_tax": 709994,
+      "itd_new_tax": 761800,
+      "expected_new_tax": 761800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_20",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 3700000,
+      "itd_old_tax": 730314,
+      "expected_old_tax": 730314,
+      "itd_new_tax": 808600,
+      "expected_new_tax": 808600,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_21",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 3850000,
+      "itd_old_tax": 730664,
+      "expected_old_tax": 730664,
+      "itd_new_tax": 855400,
+      "expected_new_tax": 855400,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_22",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 4000000,
+      "itd_old_tax": 821184,
+      "expected_old_tax": 821184,
+      "itd_new_tax": 902200,
+      "expected_new_tax": 902200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_REAL_23",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 4150000,
+      "itd_old_tax": 876134,
+      "expected_old_tax": 876134,
+      "itd_new_tax": 949000,
+      "expected_new_tax": 949000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_RND_01",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 612345,
+      "itd_old_tax": 25967,
+      "expected_old_tax": 25967,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_RND_02",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 775123,
+      "itd_old_tax": 59824,
+      "expected_old_tax": 59824,
+      "itd_new_tax": 127,
+      "expected_new_tax": 127,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_RND_03",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 845634,
+      "itd_old_tax": 74491,
+      "expected_old_tax": 74491,
+      "itd_new_tax": 28145,
+      "expected_new_tax": 28145,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_RND_04",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 845635,
+      "itd_old_tax": 74492,
+      "expected_old_tax": 74492,
+      "itd_new_tax": 28145,
+      "expected_new_tax": 28145,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_RND_05",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 999999,
+      "itd_old_tax": 106598,
+      "expected_old_tax": 106598,
+      "itd_new_tax": 44198,
+      "expected_new_tax": 44198,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_RND_06",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1234567,
+      "itd_old_tax": 174584,
+      "expected_old_tax": 174584,
+      "itd_new_tax": 76892,
+      "expected_new_tax": 76892,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_RND_07",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 1543219,
+      "itd_old_tax": 270883,
+      "expected_old_tax": 270883,
+      "itd_new_tax": 138988,
+      "expected_new_tax": 138988,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_RND_08",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 2345678,
+      "itd_old_tax": 521251,
+      "expected_old_tax": 521251,
+      "itd_new_tax": 386051,
+      "expected_new_tax": 386051,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_RND_09",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 5075123,
+      "itd_old_tax": 1391127,
+      "expected_old_tax": 1391127,
+      "itd_new_tax": 1237727,
+      "expected_new_tax": 1237727,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY24_RND_10",
+      "financial_year": "FY 2024-25",
+      "gross_salary": 10075456,
+      "itd_old_tax": 3243974,
+      "expected_old_tax": 3243974,
+      "itd_new_tax": 3077834,
+      "expected_new_tax": 3077834,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_01",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 400000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_02",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 475000,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_03",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 475100,
+      "itd_old_tax": 0,
+      "expected_old_tax": 0,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_04",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 600000,
+      "itd_old_tax": 23400,
+      "expected_old_tax": 23400,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_05",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 800000,
+      "itd_old_tax": 65000,
+      "expected_old_tax": 65000,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_06",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 875000,
+      "itd_old_tax": 80600,
+      "expected_old_tax": 80600,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_07",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 875100,
+      "itd_old_tax": 80620,
+      "expected_old_tax": 80620,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_08",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1000000,
+      "itd_old_tax": 106600,
+      "expected_old_tax": 106600,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_09",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1200000,
+      "itd_old_tax": 163800,
+      "expected_old_tax": 163800,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_10",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1274900,
+      "itd_old_tax": 187168,
+      "expected_old_tax": 187168,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_11",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1275000,
+      "itd_old_tax": 187200,
+      "expected_old_tax": 187200,
+      "itd_new_tax": 0,
+      "expected_new_tax": 0,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_12",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1275001,
+      "itd_old_tax": 187200,
+      "expected_old_tax": 187200,
+      "itd_new_tax": 1,
+      "expected_new_tax": 1,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_13",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1275100,
+      "itd_old_tax": 187231,
+      "expected_old_tax": 187231,
+      "itd_new_tax": 104,
+      "expected_new_tax": 104,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_14",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1280000,
+      "itd_old_tax": 188760,
+      "expected_old_tax": 188760,
+      "itd_new_tax": 5200,
+      "expected_new_tax": 5200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_15",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1290000,
+      "itd_old_tax": 191880,
+      "expected_old_tax": 191880,
+      "itd_new_tax": 15600,
+      "expected_new_tax": 15600,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_16",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1300000,
+      "itd_old_tax": 195000,
+      "expected_old_tax": 195000,
+      "itd_new_tax": 26000,
+      "expected_new_tax": 26000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_17",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1325000,
+      "itd_old_tax": 202800,
+      "expected_old_tax": 202800,
+      "itd_new_tax": 52000,
+      "expected_new_tax": 52000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_18",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1345000,
+      "itd_old_tax": 209040,
+      "expected_old_tax": 209040,
+      "itd_new_tax": 72800,
+      "expected_new_tax": 72800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_19",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1346000,
+      "itd_old_tax": 209352,
+      "expected_old_tax": 209352,
+      "itd_new_tax": 73476,
+      "expected_new_tax": 73476,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_20",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1350000,
+      "itd_old_tax": 210600,
+      "expected_old_tax": 210600,
+      "itd_new_tax": 74100,
+      "expected_new_tax": 74100,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_21",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1400000,
+      "itd_old_tax": 226200,
+      "expected_old_tax": 226200,
+      "itd_new_tax": 81900,
+      "expected_new_tax": 81900,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_22",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1600000,
+      "itd_old_tax": 288600,
+      "expected_old_tax": 288600,
+      "itd_new_tax": 113100,
+      "expected_new_tax": 113100,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_23",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1675000,
+      "itd_old_tax": 312000,
+      "expected_old_tax": 312000,
+      "itd_new_tax": 124800,
+      "expected_new_tax": 124800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_24",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1850000,
+      "itd_old_tax": 366600,
+      "expected_old_tax": 366600,
+      "itd_new_tax": 161200,
+      "expected_new_tax": 161200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_25",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 2075000,
+      "itd_old_tax": 436800,
+      "expected_old_tax": 436800,
+      "itd_new_tax": 208000,
+      "expected_new_tax": 208000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_26",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 2250000,
+      "itd_old_tax": 491400,
+      "expected_old_tax": 491400,
+      "itd_new_tax": 253500,
+      "expected_new_tax": 253500,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_27",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 2475000,
+      "itd_old_tax": 561600,
+      "expected_old_tax": 561600,
+      "itd_new_tax": 312000,
+      "expected_new_tax": 312000,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_28",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 2500000,
+      "itd_old_tax": 569400,
+      "expected_old_tax": 569400,
+      "itd_new_tax": 319800,
+      "expected_new_tax": 319800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_29",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 3000000,
+      "itd_old_tax": 725400,
+      "expected_old_tax": 725400,
+      "itd_new_tax": 475800,
+      "expected_new_tax": 475800,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_30",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 5075000,
+      "itd_old_tax": 1391000,
+      "expected_old_tax": 1391000,
+      "itd_new_tax": 1123200,
+      "expected_new_tax": 1123200,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_31",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 5500000,
+      "itd_old_tax": 1655940,
+      "expected_old_tax": 1655940,
+      "itd_new_tax": 1381380,
+      "expected_new_tax": 1381380,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_32",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 10200000,
+      "itd_old_tax": 3373500,
+      "expected_old_tax": 3373500,
+      "itd_new_tax": 3081520,
+      "expected_new_tax": 3081520,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_33",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 20500000,
+      "itd_old_tax": 7419750,
+      "expected_old_tax": 7419750,
+      "itd_new_tax": 7115680,
+      "expected_new_tax": 7115680,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_34",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 1275000,
+      "itd_old_tax": 187200,
+      "expected_old_tax": 187200,
+      "itd_new_tax": 62400,
+      "expected_new_tax": 62400,
+      "exact_match": true
+    },
+    {
+      "case_id": "FY25_FA_35",
+      "financial_year": "FY 2025-26",
+      "gross_salary": 2000000,
+      "itd_old_tax": 146640,
+      "expected_old_tax": 146640,
+      "itd_new_tax": 192400,
+      "expected_new_tax": 192400,
+      "exact_match": true
+    }
+  ]
+}

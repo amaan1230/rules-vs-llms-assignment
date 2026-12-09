@@ -1,0 +1,485 @@
+{
+  "protocol": {
+    "raw_rows": 24000,
+    "clean_pool_rows": 21512,
+    "rows_removed_by_reason": {
+      "closed_before_created": 9,
+      "zip_borough_mismatch": 10,
+      "borough_unspecified": 64,
+      "zip_or_latlon_missing": 464,
+      "phone_or_email_in_text": 587,
+      "near_duplicate": 1438,
+      "status_resolution_contradiction": 10
+    },
+    "reference_rows": 10756,
+    "eval_batches": 10,
+    "batch_size": 1000,
+    "injection_rate": 0.05,
+    "seed": 2023,
+    "vcpu_usd_per_hour_assumed": 0.05
+  },
+  "rules": {
+    "a_column_renamed_or_dropped": {
+      "level": "batch",
+      "rows_per_sec": 18525380,
+      "cost_per_million_rows_usd": 1e-06,
+      "explainability_0_4": 4,
+      "sample_alert": "schema mismatch: missing ['closed_date'], unexpected []",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0
+    },
+    "b_column_type_change": {
+      "level": "batch",
+      "rows_per_sec": 1154788,
+      "cost_per_million_rows_usd": 1.2e-05,
+      "explainability_0_4": 4,
+      "sample_alert": "latitude expected float, got object",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0
+    },
+    "c_date_format_switch": {
+      "level": "row",
+      "rows_per_sec": 270332,
+      "cost_per_million_rows_usd": 5.1e-05,
+      "explainability_0_4": 4,
+      "sample_alert": "50 created_date values not ISO-8601 (first at row 950)",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 1.0,
+      "precision_on_corrupted": 1.0,
+      "false_alarm_rate": 0.0,
+      "raw_data_alert_rate": 0.0
+    },
+    "d_lat_lon_swapped": {
+      "level": "row",
+      "rows_per_sec": 1058403,
+      "cost_per_million_rows_usd": 1.3e-05,
+      "explainability_0_4": 4,
+      "sample_alert": "50 rows outside NYC bounding box (50 fit if lat/lon are swapped)",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 1.0,
+      "precision_on_corrupted": 1.0,
+      "false_alarm_rate": 0.0,
+      "raw_data_alert_rate": 0.0
+    },
+    "e_exact_duplicates": {
+      "level": "row",
+      "rows_per_sec": 186871,
+      "cost_per_million_rows_usd": 7.4e-05,
+      "explainability_0_4": 4,
+      "sample_alert": "100 rows are exact copies of another row",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 1.0,
+      "precision_on_corrupted": 1.0,
+      "false_alarm_rate": 0.0,
+      "raw_data_alert_rate": 0.0
+    },
+    "f_near_duplicates": {
+      "level": "row",
+      "rows_per_sec": 60069,
+      "cost_per_million_rows_usd": 0.000231,
+      "explainability_0_4": 4,
+      "sample_alert": "98 rows share normalised address+complaint+descriptor within 10 min",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 1.0,
+      "precision_on_corrupted": 1.0,
+      "false_alarm_rate": 0.0,
+      "raw_data_alert_rate": 0.0048
+    },
+    "g_agency_null_spike": {
+      "level": "batch",
+      "rows_per_sec": 93780,
+      "cost_per_million_rows_usd": 0.000148,
+      "explainability_0_4": 4,
+      "sample_alert": "HPD: 50% of 133 rows null in latitude",
+      "false_alarm_batches": "9/10",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.9
+    },
+    "h_closed_before_created": {
+      "level": "row",
+      "rows_per_sec": 514779,
+      "cost_per_million_rows_usd": 2.7e-05,
+      "explainability_0_4": 4,
+      "sample_alert": "50 rows closed before they were created",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 1.0,
+      "precision_on_corrupted": 1.0,
+      "false_alarm_rate": 0.0,
+      "raw_data_alert_rate": 0.0004
+    },
+    "i_zip_borough_mismatch": {
+      "level": "row",
+      "rows_per_sec": 687214,
+      "cost_per_million_rows_usd": 2e-05,
+      "explainability_0_4": 4,
+      "sample_alert": "50 ZIPs outside their borough's USPS prefixes",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 1.0,
+      "precision_on_corrupted": 1.0,
+      "false_alarm_rate": 0.0,
+      "raw_data_alert_rate": 0.0005
+    },
+    "j_complaint_descriptor_mismatch": {
+      "level": "row",
+      "rows_per_sec": 2213467,
+      "cost_per_million_rows_usd": 6e-06,
+      "explainability_0_4": 4,
+      "sample_alert": "62 (complaint_type, descriptor) pairs not in the reviewed allowlist",
+      "false_alarm_batches": "10/10",
+      "detection_rate": 1.0,
+      "precision_on_corrupted": 0.83,
+      "false_alarm_rate": 0.0107,
+      "raw_data_alert_rate": 0.0109
+    },
+    "k_resolution_contradicts_status": {
+      "level": "row",
+      "rows_per_sec": 19708,
+      "cost_per_million_rows_usd": 0.000705,
+      "explainability_0_4": 4,
+      "sample_alert": "8 rows: status not Closed but text says work is done",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 0.385,
+      "precision_on_corrupted": 1.0,
+      "false_alarm_rate": 0.0,
+      "raw_data_alert_rate": 0.0004
+    },
+    "l_pii_in_free_text": {
+      "level": "row",
+      "rows_per_sec": 37495,
+      "cost_per_million_rows_usd": 0.00037,
+      "explainability_0_4": 4,
+      "sample_alert": "13 resolution_description values contain a phone",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 0.52,
+      "precision_on_corrupted": 1.0,
+      "false_alarm_rate": 0.0,
+      "raw_data_alert_rate": 0.0007
+    }
+  },
+  "stats": {
+    "a_column_renamed_or_dropped": {
+      "level": "batch",
+      "rows_per_sec": 15321,
+      "cost_per_million_rows_usd": 0.000907,
+      "explainability_0_4": 4,
+      "sample_alert": "no column named closed_date; 'created_date' has the same content profile (L1 0.01)",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0
+    },
+    "b_column_type_change": {
+      "level": "batch",
+      "rows_per_sec": 94404,
+      "cost_per_million_rows_usd": 0.000147,
+      "explainability_0_4": 4,
+      "sample_alert": "latitude: value-type mix shifted (L1 2.00)",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0
+    },
+    "c_date_format_switch": {
+      "level": "row",
+      "rows_per_sec": 57363,
+      "cost_per_million_rows_usd": 0.000242,
+      "explainability_0_4": 4,
+      "sample_alert": "50 created_date values have a shape seen in <0.1% of reference rows",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 1.0,
+      "precision_on_corrupted": 1.0,
+      "false_alarm_rate": 0.0,
+      "raw_data_alert_rate": 0.0
+    },
+    "d_lat_lon_swapped": {
+      "level": "row",
+      "rows_per_sec": 1350202,
+      "cost_per_million_rows_usd": 1e-05,
+      "explainability_0_4": 4,
+      "sample_alert": "50 rows with robust z > 8 on coordinates",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 1.0,
+      "precision_on_corrupted": 1.0,
+      "false_alarm_rate": 0.0,
+      "raw_data_alert_rate": 0.0
+    },
+    "e_exact_duplicates": {
+      "level": "row",
+      "rows_per_sec": 89495,
+      "cost_per_million_rows_usd": 0.000155,
+      "explainability_0_4": 4,
+      "sample_alert": "100 rows share a row hash",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 1.0,
+      "precision_on_corrupted": 1.0,
+      "false_alarm_rate": 0.0,
+      "raw_data_alert_rate": 0.0
+    },
+    "f_near_duplicates": {
+      "level": "row",
+      "rows_per_sec": 14201,
+      "cost_per_million_rows_usd": 0.000978,
+      "explainability_0_4": 4,
+      "sample_alert": "108 rows have a >=0.85-similar neighbour within 60 min",
+      "false_alarm_batches": "10/10",
+      "detection_rate": 0.972,
+      "precision_on_corrupted": 0.87,
+      "false_alarm_rate": 0.0147,
+      "raw_data_alert_rate": 0.0336
+    },
+    "g_agency_null_spike": {
+      "level": "batch",
+      "rows_per_sec": 43513,
+      "cost_per_million_rows_usd": 0.000319,
+      "explainability_0_4": 4,
+      "sample_alert": "HPD latitude null rate 50% vs reference 0.0% (z=80)",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 1.0,
+      "false_alarm_rate": 0.0
+    },
+    "h_closed_before_created": {
+      "level": "row",
+      "rows_per_sec": 443675,
+      "cost_per_million_rows_usd": 3.1e-05,
+      "explainability_0_4": 4,
+      "sample_alert": "50 resolution durations below the reference floor",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 1.0,
+      "precision_on_corrupted": 1.0,
+      "false_alarm_rate": 0.0,
+      "raw_data_alert_rate": 0.0004
+    },
+    "i_zip_borough_mismatch": {
+      "level": "row",
+      "rows_per_sec": 1165460,
+      "cost_per_million_rows_usd": 1.2e-05,
+      "explainability_0_4": 4,
+      "sample_alert": "50 ZIP/borough pairs seen in <2% of reference rows for that ZIP",
+      "false_alarm_batches": "0/10",
+      "detection_rate": 1.0,
+      "precision_on_corrupted": 1.0,
+      "false_alarm_rate": 0.0,
+      "raw_data_alert_rate": 0.0005
+    },
+    "j_complaint_descriptor_mismatch": {
+      "level": "row",
+      "rows_per_sec": 29489,
+      "cost_per_million_rows_usd": 0.000471,
+      "explainability_0_4": 4,
+      "sample_alert": "61 descriptors unlikely (<2%) for their complaint_type",
+      "false_alarm_batches": "10/10",
+      "detection_rate": 0.984,
+      "precision_on_corrupted": 0.86,
+      "false_alarm_rate": 0.0085,
+      "raw_data_alert_rate": 0.0102
+    },
+    "k_resolution_contradicts_status": {
+      "level": "row",
+      "rows_per_sec": 35124,
+      "cost_per_million_rows_usd": 0.000395,
+      "explainability_0_4": 4,
+      "sample_alert": "44 statuses have <5% probability given the resolution text",
+      "false_alarm_batches": "2/10",
+      "detection_rate": 0.802,
+      "precision_on_corrupted": 0.992,
+      "false_alarm_rate": 0.0003,
+      "raw_data_alert_rate": 0.0008
+    },
+    "l_pii_in_free_text": {
+      "level": "row",
+      "rows_per_sec": 103113,
+      "cost_per_million_rows_usd": 0.000135,
+      "explainability_0_4": 4,
+      "sample_alert": "57 free-text values with >=2 tokens unseen in reference",
+      "false_alarm_batches": "10/10",
+      "detection_rate": 1.0,
+      "precision_on_corrupted": 0.877,
+      "false_alarm_rate": 0.0074,
+      "raw_data_alert_rate": 0.0286
+    }
+  },
+  "llm": {
+    "rows_per_call": 30,
+    "estimated_tokens_per_row": 208.3,
+    "estimated_cost_per_million_rows_usd_payg_if_every_row_reviewed": 92.49,
+    "status": "completed",
+    "model": "gemini-3.5-flash-lite",
+    "calls": 14,
+    "mean_latency_ms_per_call": 1271.9,
+    "rows_per_sec_sequential": 23.59,
+    "measured_tokens_per_row_in": 309.2,
+    "measured_tokens_per_row_out": 3.1,
+    "cost_per_million_rows_usd_payg_if_every_row_reviewed": 100.43,
+    "clean_rows_reviewed": 60,
+    "clean_rows_falsely_flagged": 1,
+    "false_alarm_rate": 0.0167,
+    "per_type": {
+      "a_column_renamed_or_dropped": {
+        "explainability_0_4": 0.0,
+        "sample_alert": "",
+        "detected": false,
+        "clean_sample_false_alarms": 0
+      },
+      "b_column_type_change": {
+        "explainability_0_4": 2,
+        "sample_alert": "incident_zip arrives as float64 instead of string",
+        "detected": true,
+        "clean_sample_false_alarms": 0
+      },
+      "c_date_format_switch": {
+        "explainability_0_4": 1,
+        "sample_alert": "Date format switches partway through the batch from ISO-8601 to MM/DD/YYYY HH:MM:SS AM/PM format around row 950.",
+        "detection_rate_on_reviewed_rows": 0.0,
+        "wrong_rows_flagged": 0,
+        "clean_sample_false_alarms": 0
+      },
+      "d_lat_lon_swapped": {
+        "explainability_0_4": 2,
+        "sample_alert": "Latitude value is negative (~ -73.85), which corresponds to longitude coordinates in NYC.",
+        "detection_rate_on_reviewed_rows": 0.167,
+        "wrong_rows_flagged": 0,
+        "clean_sample_false_alarms": 0
+      },
+      "e_exact_duplicates": {
+        "explainability_0_4": 0.0,
+        "sample_alert": "",
+        "detection_rate_on_reviewed_rows": 0.0,
+        "wrong_rows_flagged": 0,
+        "clean_sample_false_alarms": 0
+      },
+      "f_near_duplicates": {
+        "explainability_0_4": 0.0,
+        "sample_alert": "",
+        "detection_rate_on_reviewed_rows": 0.0,
+        "wrong_rows_flagged": 0,
+        "clean_sample_false_alarms": 0
+      },
+      "g_agency_null_spike": {
+        "explainability_0_4": 0.0,
+        "sample_alert": "",
+        "detected": false,
+        "clean_sample_false_alarms": 0
+      },
+      "h_closed_before_created": {
+        "explainability_0_4": 2,
+        "sample_alert": "closed_date (2023-12-12) is earlier than created_date (2023-12-15)",
+        "detection_rate_on_reviewed_rows": 1.0,
+        "wrong_rows_flagged": 0,
+        "clean_sample_false_alarms": 1
+      },
+      "i_zip_borough_mismatch": {
+        "explainability_0_4": 2,
+        "sample_alert": "ZIP code 10005 corresponds to Manhattan, but borough is BROOKLYN and address is BERGEN STREET",
+        "detection_rate_on_reviewed_rows": 0.167,
+        "wrong_rows_flagged": 0,
+        "clean_sample_false_alarms": 0
+      },
+      "j_complaint_descriptor_mismatch": {
+        "explainability_0_4": 0.0,
+        "sample_alert": "",
+        "detection_rate_on_reviewed_rows": 0.0,
+        "wrong_rows_flagged": 0,
+        "clean_sample_false_alarms": 0
+      },
+      "k_resolution_contradicts_status": {
+        "explainability_0_4": 2,
+        "sample_alert": "Resolution description mentions Parks inspecting for a street tree, but complaint was NYPD Noise - Street/Sidewalk.",
+        "detection_rate_on_reviewed_rows": 0.167,
+        "wrong_rows_flagged": 0,
+        "clean_sample_false_alarms": 0
+      },
+      "l_pii_in_free_text": {
+        "explainability_0_4": 2,
+        "sample_alert": "Contains personal email address maria.gonzalez13@gmail.com",
+        "detection_rate_on_reviewed_rows": 0.667,
+        "wrong_rows_flagged": 0,
+        "clean_sample_false_alarms": 0
+      }
+    }
+  },
+  "hybrid": {
+    "status": "completed_with_llm",
+    "batches": 4,
+    "injection_rate_per_type": 0.02,
+    "per_type": {
+      "a_column_renamed_or_dropped": {
+        "detection_rate": 1.0,
+        "batches": 4
+      },
+      "b_column_type_change": {
+        "detection_rate": 1.0,
+        "batches": 4
+      },
+      "c_date_format_switch": {
+        "detection_rate": 1.0,
+        "injected_rows": 80
+      },
+      "d_lat_lon_swapped": {
+        "detection_rate": 1.0,
+        "injected_rows": 80
+      },
+      "e_exact_duplicates": {
+        "detection_rate": 1.0,
+        "injected_rows": 160
+      },
+      "f_near_duplicates": {
+        "detection_rate": 1.0,
+        "injected_rows": 160
+      },
+      "g_agency_null_spike": {
+        "detection_rate": 1.0,
+        "batches": 4
+      },
+      "h_closed_before_created": {
+        "detection_rate": 1.0,
+        "injected_rows": 80
+      },
+      "i_zip_borough_mismatch": {
+        "detection_rate": 1.0,
+        "injected_rows": 79
+      },
+      "j_complaint_descriptor_mismatch": {
+        "detection_rate": 0.887,
+        "injected_rows": 80
+      },
+      "k_resolution_contradicts_status": {
+        "detection_rate": 0.836,
+        "injected_rows": 73
+      },
+      "l_pii_in_free_text": {
+        "detection_rate": 1.0,
+        "injected_rows": 73
+      }
+    },
+    "false_alarm_rows_in_corrupted_batches": 1,
+    "false_alarm_rate_corrupted_batches": 0.00034,
+    "false_alarm_rate_clean_batches": 0.00025,
+    "false_alarm_rows_clean_batches_by_type": {
+      "j_complaint_descriptor_mismatch": 1
+    },
+    "rows_processed": 16160,
+    "deterministic_rows_per_sec": 9538,
+    "share_of_rows_sent_to_llm": 0.01702,
+    "llm_calls": 15,
+    "llm_rejected_alerts": 159,
+    "human_review_queue_rows": 0,
+    "tokens_per_llm_item": {
+      "in": 60.6,
+      "out": 31.9,
+      "measured": true
+    },
+    "cost_per_million_rows_usd": {
+      "deterministic_compute": 0.0015,
+      "llm_payg": 1.666,
+      "total": 1.6674
+    }
+  },
+  "llm_usage_total": {
+    "total_calls": 29,
+    "total_input_tokens": 146505,
+    "total_output_tokens": 10060,
+    "avg_latency_ms": 1567.53,
+    "free_tier_cost_usd": 0.0,
+    "projected_payg_cost_usd": 0.069101
+  }
+}

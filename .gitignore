@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+project_a/hybrid_engine/llm_generated_raw_*.py
